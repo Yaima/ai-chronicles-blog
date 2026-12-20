@@ -1,5 +1,5 @@
 ---
-title: "Positronic Mind: An Engine Modeled on Andrew"
+title: "Positronic Mind"
 category: "Reflections"
 description: "A personal AI agent that learns one person's values, checks every action against them, and can decline a request, including mine. It starts with Andrew Martin in The Bicentennial Man."
 pubDate: 2026-12-17
